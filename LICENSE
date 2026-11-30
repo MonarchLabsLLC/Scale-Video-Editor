@@ -1,0 +1,102 @@
+SCALE VIDEO EDITOR SOURCE-AVAILABLE LICENSE
+Version 1.0, November 28, 2026
+
+Copyright (c) 2026 Monarch Labs, LLC (Scale and Scale.gg). All rights
+reserved, except for the permissions below.
+
+"We" and "us" mean Monarch Labs, LLC, which operates Scale and Scale.gg. "You"
+means the person or organization using the Software. "Software" means Scale
+Video Editor: its source code, its installers and the other files in this
+repository, and any copy of them, modified or not. "Product Materials" means
+the Software's code, prompts, formats, documentation and bundled images.
+
+This is a source-available license. You can read and change the source code.
+It is not an open-source license.
+
+1. WHAT YOU MAY DO
+
+As long as you follow this license, we grant you a worldwide, non-exclusive,
+non-transferable license, at no charge, to:
+
+  a. Use the Software for your own personal purposes and in your own business.
+  b. Make videos with the Software, and use or sell those videos. This includes
+     videos you make for paying clients. We claim no ownership of them.
+  c. Read and copy the source code, and modify it for your own personal or
+     business use. Your employees, and contractors working for you, may use
+     your modified copy only for that work.
+  d. Share an unmodified copy of the Software, or a link to our official
+     download, free of charge, under its own name and with this license and the
+     NOTICE.md file.
+  e. Keep a fork on a code-hosting service, under its own name and with this
+     license, to prepare a modification for your own use or a contribution to
+     us.
+
+2. WHAT YOU MAY NOT DO
+
+Without our express prior written permission, you may not:
+
+  a. Sell, resell, rent, lease or sublicense the Software, modified or not, in
+     whole or in part, or charge for access to it or for a copy of it.
+  b. Include the Software, or any part of it, in a paid product, bundle,
+     membership, course or service, or offer it as a bonus with one.
+  c. Rebrand the Software, white label it, or offer it under another name, logo
+     or brand, whether for money or free.
+  d. Distribute a modified version of the Software, or a product made from the
+     Software or its source code, except as section 1(e) allows.
+  e. Offer the Software to others as a hosted or managed service.
+  f. Copy a substantial part of the Product Materials into a product or service
+     that competes with the Software.
+  g. Remove or change a copyright, license or ownership notice.
+  h. Use the names or logos Scale, Scale.gg, Scale Video Editor or Monarch Labs,
+     except to say truthfully that you use the Software or where it comes from.
+
+Section 1(b) is not limited by this section. You may charge clients for your
+own work, including editing done with the Software.
+
+3. WRITTEN PERMISSION
+
+Written permission must be signed by an authorized representative of Monarch
+Labs, LLC. To ask for it, write to support@scale.gg.
+
+4. OTHER PEOPLE'S WORK
+
+Parts of the Software, and tools it works with, belong to other people and keep
+their own licenses. This license does not limit any right those licenses give
+you. See NOTICE.md.
+
+5. EARLIER VERSIONS
+
+Version 1.0.17 and earlier versions of Scale Video Editor were published under
+the MIT License. Copies of those versions remain available under the MIT
+License. This license applies to version 1.0.18 and later, to the extent they
+contain material not already published under the MIT License, and to the whole
+of those versions as a compilation.
+
+6. CONTRIBUTIONS
+
+If you send us a contribution, you confirm you have the right to do so, and you
+give us a perpetual, irrevocable, worldwide, royalty-free, non-exclusive
+license to use, modify, distribute, sublicense and relicense it as part of the
+Software or otherwise. You keep ownership of your contribution.
+
+7. ENDING
+
+If you break this license, your permissions end. If it is your first breach and
+you fully correct it within 30 days after we tell you, they are restored. When
+your permissions end, stop using the Software and delete your copies. Sections 2,
+3, 4, 6, 7, 8 and 9 continue.
+
+8. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, TITLE AND NONINFRINGEMENT. TO THE FULLEST EXTENT THE
+LAW ALLOWS, IN NO EVENT SHALL MONARCH LABS, LLC, ITS AFFILIATES OR CONTRIBUTORS
+BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT
+OR OTHERWISE, ARISING FROM THE SOFTWARE, THIS LICENSE OR USE OF THE SOFTWARE.
+
+9. GENERAL
+
+We reserve every right not expressly granted. Nothing here limits fair use or
+any other right the law does not let a license remove. If a part of this license
+cannot be enforced, the rest stays in force.
